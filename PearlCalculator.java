@@ -5,7 +5,7 @@ import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.network.ClientPlayerEntity;
 import net.minecraft.entity.decoration.painting.PaintingEntity;
 import net.minecraft.item.Items;
-import net.minecraft.until.shape.VoxelShape;
+import net.minecraft.util.shape.VoxelShape;
 import net.minecraft.util.hit.HitResult;
 import net.minecraft.util.math.Box;
 import net.minecraft.util.math.MathHelper;
