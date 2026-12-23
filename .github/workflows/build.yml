@@ -6,6 +6,15 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v6
+      - name: ulozenie plikow
+        run: |
+          J=src/main/java/pl/xmas/helper
+          R=src/main/resources
+          mkdir -p $J/mixin $R/assets/xmashelper/lang
+          cp XmasHelper.java XmasScreen.java Config.java SlotLock.java HeartRenderer.java PearlCalculator.java $J/
+          cp HandledScreenMixin.java ClientPlayerEntityMixin.java $J/mixin/
+          cp fabric.mod.json xmashelper.mixins.json $R/
+          cp pl_pl.json en_us.json $R/assets/xmashelper/lang/
       - uses: actions/setup-java@v5
         with:
           java-version: '25'
